@@ -2,17 +2,19 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: white;
 }
 body{
     font-family: 'Poppins', sans-serif;
-    background: #737171;
+    background: #0f172a;
     
 }
 .container{
    
     width: 100%;
     height: 100vh;
-    background: #fff;
+    background: #0f172a;
     border-radius: 5px;
     box-shadow: 0 5px 10px rgba(0,0,0,0.15);
 
@@ -21,7 +23,7 @@ body{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:20px 8%;
+padding:10px 8%;
 background:rgba(255,255,255,0.05);
 backdrop-filter:blur(10px);
 position:fixed;
@@ -30,10 +32,17 @@ z-index:1000;
 }
 
 .logo{
+display:flex;
+justify-content:center;
+align-items:center;
 font-size:28px;
 font-weight:700;
 color:#D4AF37;
 animation:glow 2s infinite;
+}
+.logo img{
+    width: 80px;
+    height:80px;
 }
 
 .navbar ul{
@@ -153,6 +162,117 @@ transform:translateY(-5px);
 
 
 
+.about{
+border-bottom:2px solid #D4AF37;
+border-top:2px solid #D4AF37;
+padding:80px 8%;
+display:flex;
+}
+
+.about h2{
+    color:white;
+    font-size:40px;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.about p{
+    color:white;
+
+font-size:20px;
+}
+.about-content{
+justify-content:center;
+align-items:center;
+margin-right:50px;
+margin-left:50px;
+}
+.about-image img{
+    border:2px solid #D4AF37;
+    width:400px;
+    height:400px;
+    border-radius:20px;
+    transition:.5s;
+
+}
+.about-image img:hover{
+    transform:scale(1.05);
+    transition:.5s;
+}
+.about-btns{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+}
+.about-btns button{
+padding:30px 95px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:rgba(255,255,255,0.05);
+color:rgb(255, 255, 255);
+cursor:pointer;
+transition:.5s;
+
+}
+.about-btns button #btn-e{
+    font-weight:600;
+    font-size:20px;
+    color:rgb(68, 168, 255);
+    
+}
+.about-btns button #btn-s{
+    font-weight:600;
+    font-size:20px;
+    color:rgb(162, 7, 213);
+}
+.about-btns button:hover{
+transform:translateY(-5px);
+}
+
+
+
+
+
+
+
+
+.events{
+padding:80px 8%;
+text-align:center;
+}
+
+.events h2{
+margin-bottom:40px;
+font-size:40px;
+}
+
+.event-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.event-card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+transition:.5s;
+}
+
+.event-card:hover{
+transform:scale(1.05);
+}
+
+.event-card button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#D4AF37;
+cursor:pointer;
+}
 
 
 
