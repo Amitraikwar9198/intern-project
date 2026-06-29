@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="./Sign-in-up.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
     <div class="content">
         <div class="left-side">
@@ -16,29 +18,32 @@
             </div>
             <div class="welcome">
                 <h2>Welcome Back!</h2>
-            <p>To keep connected with us please sign in with your personal information.</p>
-            <button class="login"> <a href="http://127.0.0.1:5500/Sing-up.html">Sign Up</a> </button>
+                <p>To keep connected with us please sign in with your personal information.</p>
+                <a class="login-btn" href="./Sing-up.html">Sign Up</a>
 
             </div>
-            
+
         </div>
         <div class="right-side">
             <h1>Sign In</h1>
             <form action="login.php" method="POST">
-                <label><i class="fa-solid fa-user"></i><input type="text" name="username" placeholder="Username" required></label>
-                <label><i class="fa-solid fa-lock"></i><input type="password" name="password" placeholder="Password" required></label>
-                
+                <label><i class="fa-solid fa-user"></i><input type="text" name="username" placeholder="Username"
+                        required></label>
+                <label><i class="fa-solid fa-lock"></i><input type="password" name="password" placeholder="Password"
+                        required></label>
+
                 <button type="submit">Sign In</button>
                 <div class="login-with">
-                
-                <a href="#"><i class="fa-brands fa-google"></i></a>
-                <a href="#"><i class="fa-brands fa-facebook"> </i></a>
-                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
-                
-            </div>
+
+                    <a href="#" aria-label="Sign in with Google"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" aria-label="Sign in with Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Sign in with X"><i class="fa-brands fa-square-x-twitter"></i></a>
+
+                </div>
             </form>
             <p>Don't have an account? <a href="http://127.0.0.1:5500/Sing-up.html">Sign Up</a></p>
         </div>
     </div>
 </body>
+
 </html>

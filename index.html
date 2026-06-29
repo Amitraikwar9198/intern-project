@@ -6,28 +6,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RoyalEventCraft</title>
     <link rel="stylesheet" href="./style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
     <div class="container">
         <header>
             <nav class="navbar">
-                <div class="logo"><img src="./images/logo.png" alt="RoyalEventCraft Logo"> RoyalEventCraft</div>
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Events</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Gallery</a></li>
-                    <li><a href="#">Contact</a></li>
+                <a class="logo" href="#hero"><img src="./images/logo.png" alt="RoyalEventCraft Logo">
+                    RoyalEventCraft</a>
+                <ul class="nav-links">
+                    <li><a class="active" href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
                 <div class="buttons">
-                    <button class="login"><a href="http://127.0.0.1:5500/Sign-in.html">Login</a></button>
-                    <button class="register"><a href="http://127.0.0.1:5500/Sing-up.html">Register</a></button>
+                    <a class="login" href="Sign-in.html">Sign In</a>
+                    <a class="register" href="Sing-up.html">Sign Up</a>
                 </div>
             </nav>
         </header>
-        <section class="hero">
+        <section class="hero" id="hero">
             <div class="hero-content">
                 <h1>Crafting Unforgettable Moments</h1>
                 <p>Professional Event Planning and Management that transform your vision into extraordinary experiences.
@@ -56,103 +59,873 @@
                 </div>
             </div>
         </section>
-        <section class="about">
+        <section class="about" id="about">
             <div class="about-image">
                 <img src="./images/pexels-alxs-919734.jpg" alt="About Us">
             </div>
             <div class="about-content">
                 <h2>About RoyalEventCraft</h2>
-                <p>At RoyalEventCraft, we specialize in creating unforgettable experiences. Our team of expert event planners
+                <p>At RoyalEventCraft, we specialize in creating unforgettable experiences. Our team of expert event
+                    planners
                     and organizers work closely with clients to bring their visions to life. From weddings and corporate
-                    events to birthday parties and social gatherings, we handle every detail with precision and creativity.
+                    events to birthday parties and social gatherings, we handle every detail with precision and
+                    creativity.
                 </p>
                 <div class="about-btns">
-                    <button><p id="btn-e">500+</p>Events</button>
-                    <button><p id="btn-s">100% </p>Satisfaction</button>
+                    <button>
+                        <p id="btn-e">500+</p>Events
+                    </button>
+                    <button>
+                        <p id="btn-s">100% </p>Satisfaction
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+
+        <div class="event-section-container" id="events">
+            <div class="section-title">
+                <h2>Upcoming Events</h2>
+                <p>Discover exciting events happening near you.</p>
+            </div>
+            <section class="event-section">
+
+
+
+                <div class="event-grid">
+
+                    <!-- Event Card -->
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+                    <div class="event-card">
+
+                        <div class="event-image">
+                            <img src="https://picsum.photos/600/400?random=1" alt="">
+                            <span class="price">$49</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <h3>Tech Innovation Summit</h3>
+
+                            <p>
+                                Join industry experts and explore the latest trends in AI,
+                                Cloud Computing and Digital Transformation.
+                            </p>
+
+                            <div class="event-info">
+
+                                <div>
+                                    📅 <span>27 June 2026</span>
+                                </div>
+
+                                <div>
+                                    🕒 <span>10:00 AM</span>
+                                </div>
+
+                                <div>
+                                    📍 <span>New Delhi, India</span>
+                                </div>
+
+                            </div>
+
+                            <button>Register Now</button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Copy this card for more events -->
+
+                </div>
+
+            </section>
+        </div>
+
+
+
+        <div class="service" id="services">
+            <section class="services">
+
+                <div class="title">
+
+                    <h2>Our Premium Services</h2>
+
+                    <p>
+                        We provide complete event management solutions for every occasion.
+                    </p>
+
+                </div>
+
+                <div class="service-container">
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-ring"></i>
+
+                        <h3>Wedding Planning</h3>
+
+                        <p>
+                            Elegant wedding planning, venue decoration,
+                            catering, photography, entertainment, and guest management.
+                        </p>
+
+                    </div>
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <h3>Corporate Events</h3>
+
+                        <p>
+                            Professional conferences, seminars,
+                            product launches, award ceremonies,
+                            and annual business meetings.
+                        </p>
+
+                    </div>
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-music"></i>
+
+                        <h3>Concert Management</h3>
+
+                        <p>
+                            Complete concert planning including stage setup,
+                            lighting, sound systems, and artist coordination.
+                        </p>
+
+                    </div>
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-cake-candles"></i>
+
+                        <h3>Birthday Parties</h3>
+
+                        <p>
+                            Creative birthday celebrations with themes,
+                            decorations, entertainment, and catering services.
+                        </p>
+
+                    </div>
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                        <h3>College Events</h3>
+
+                        <p>
+                            Freshers' parties, farewell events,
+                            annual functions, workshops, and cultural festivals.
+                        </p>
+
+                    </div>
+
+                    <div class="service-card">
+
+                        <i class="fa-solid fa-calendar-check"></i>
+
+                        <h3>Custom Event Planning</h3>
+
+                        <p>
+                            Personalized event planning tailored
+                            to your budget, requirements, and expectations.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </div>
+
+
+
+
+        <div class="g-box" id="gallery">
+            <h1>Latest Events Gallery</h1>
+            <section class="gallery-section">
+
+
+
+                <div class="gallery">
+
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=1" alt="">
+                        <div class="content">
+                            <h3>Tech Conference</h3>
+                            <p>Explore the latest technology and innovation with industry experts.</p>
+                            <div class="info">
+                                <span>📅 27 Jun 2026</span>
+                                <span>🕒 10:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=2" alt="">
+                        <div class="content">
+                            <h3>Music Festival</h3>
+                            <p>Enjoy live music performances from popular artists and bands.</p>
+                            <div class="info">
+                                <span>📅 29 Jun 2026</span>
+                                <span>🕒 6:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=3" alt="">
+                        <div class="content">
+                            <h3>Food Carnival</h3>
+                            <p>Taste delicious dishes from famous chefs and local restaurants.</p>
+                            <div class="info">
+                                <span>📅 02 Jul 2026</span>
+                                <span>🕒 12:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=4" alt="">
+                        <div class="content">
+                            <h3>Business Meetup</h3>
+                            <p>Network with entrepreneurs, investors, and business leaders.</p>
+                            <div class="info">
+                                <span>📅 05 Jul 2026</span>
+                                <span>🕒 11:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=5" alt="">
+                        <div class="content">
+                            <h3>Art Exhibition</h3>
+                            <p>Discover inspiring artwork from talented local and international artists.</p>
+                            <div class="info">
+                                <span>📅 07 Jul 2026</span>
+                                <span>🕒 2:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=6" alt="">
+                        <div class="content">
+                            <h3>Startup Summit</h3>
+                            <p>Meet startup founders and learn about successful business strategies.</p>
+                            <div class="info">
+                                <span>📅 10 Jul 2026</span>
+                                <span>🕒 9:30 AM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=7" alt="">
+                        <div class="content">
+                            <h3>Photography Workshop</h3>
+                            <p>Improve your photography skills with professional photographers.</p>
+                            <div class="info">
+                                <span>📅 12 Jul 2026</span>
+                                <span>🕒 4:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=8" alt="">
+                        <div class="content">
+                            <h3>Sports Championship</h3>
+                            <p>Watch exciting matches featuring top athletes from around the country.</p>
+                            <div class="info">
+                                <span>📅 15 Jul 2026</span>
+                                <span>🕒 3:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=9" alt="">
+                        <div class="content">
+                            <h3>Fashion Show</h3>
+                            <p>Experience the newest fashion collections from leading designers.</p>
+                            <div class="info">
+                                <span>📅 18 Jul 2026</span>
+                                <span>🕒 7:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 10 -->
+                    <div class="card">
+                        <img src="https://picsum.photos/400/250?random=10" alt="">
+                        <div class="content">
+                            <h3>Charity Event</h3>
+                            <p>Support community development through fundraising and volunteer activities.</p>
+                            <div class="info">
+                                <span>📅 20 Jul 2026</span>
+                                <span>🕒 5:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+        </div>
+
+
+
+
+        <!-- 
+
+        <section class="events">
+            <h2>Featured Events</h2>
+
+            <div class="event-container">
+
+                <div class="event-card">
+                    <h3>Wedding Event</h3>
+                    <p>Luxury wedding planning services.</p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Corporate Event</h3>
+                    <p>Professional business conferences.</p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Birthday Party</h3>
+                    <p>Memorable birthday celebrations.</p>
+                    <button>Book Now</button>
+                </div>
+
+            </div>
+        </section>
+        <section class="events">
+            <h2>Featured Events</h2>
+
+            <div class="event-container">
+
+                <div class="event-card">
+                    <h3>Wedding Event</h3>
+                    <p>Luxury wedding planning services.</p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Corporate Event</h3>
+                    <p>Professional business conferences.</p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="event-card">
+                    <h3>Birthday Party</h3>
+                    <p>Memorable birthday celebrations.</p>
+                    <button>Book Now</button>
+                </div>
+
+            </div>
+        </section> -->
+
+
+
+
+
+        <section class="register-section">
+
+            <div class="register-container">
+
+                <div class="form-title">
+                    <h2>Event Registration</h2>
+                    <p>Please complete the form below to register for the event.</p>
+                </div>
+
+                <form action="#">
+
                     
+                    <div class="form-group">
+                        <h3>Personal Information</h3>
+
+                        <div class="row">
+
+                            <div class="input-box">
+                                <label for="fullName">Full Name</label>
+                                <input id="fullName" type="text" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="input-box">
+                                <label for="emailAddress">Email Address</label>
+                                <input id="emailAddress" type="email" placeholder="Enter your email" required>
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="input-box">
+                                <label for="phoneNumber">Phone Number</label>
+                                <input id="phoneNumber" type="tel" placeholder="+91 9876543210" required>
+                            </div>
+
+                            <div class="input-box">
+                                <label for="address">Address</label>
+                                <input id="address" type="text" placeholder="Enter your address">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                   
+                    <div class="form-group">
+
+                        <h3>Event Information</h3>
+
+                        <div class="row">
+
+                            <div class="input-box">
+                                <label for="eventSelect">Select Event</label>
+
+                                <select id="eventSelect" required>
+                                    <option>Select Event</option>
+                                    <option>Tech Conference</option>
+                                    <option>Business Summit</option>
+                                    <option>Music Festival</option>
+                                    <option>Sports Championship</option>
+                                    <option>Food Carnival</option>
+                                </select>
+
+                            </div>
+
+                            <div class="input-box">
+                                <label for="ticketCount">Number of Tickets</label>
+                                <input id="ticketCount" type="number" min="1" value="1" placeholder="1">
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="input-box">
+                                <label for="eventDate">Event Date</label>
+                                <input id="eventDate" type="date">
+                            </div>
+
+                            <div class="input-box">
+                                <label for="eventTime">Preferred Time</label>
+                                <input id="eventTime" type="time">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                  
+
+                    <div class="form-group">
+
+                        <h3>Additional Information</h3>
+
+                        <div class="input-box">
+                            <label for="specialRequest">Special Request</label>
+                            <textarea id="specialRequest" rows="5" placeholder="Write your message here..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <!-- Booking Summary
+
+            <div class="booking-summary">
+
+                <h3>Booking Summary</h3>
+
+                <div class="summary-row">
+                    <span>Event</span>
+                    <span>Tech Conference</span>
                 </div>
+
+                <div class="summary-row">
+                    <span>Tickets</span>
+                    <span>2</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Price</span>
+                    <span>₹1500</span>
+                </div>
+
+                <div class="summary-row total">
+                    <span>Total Amount</span>
+                    <span>₹3000</span>
+                </div>
+
             </div>
+
+             Payment -->
+
+                    <!-- <div class="payment-section">
+
+                <h3>Payment Method</h3>
+
+                <label>
+                    <input type="radio" name="payment" checked>
+                    UPI
+                </label>
+
+                <label>
+                    <input type="radio" name="payment">
+                    Credit Card
+                </label>
+
+                <label>
+                    <input type="radio" name="payment">
+                    Debit Card
+                </label>
+
+                <label>
+                    <input type="radio" name="payment">
+                    Net Banking
+                </label>
+
+                <label>
+                    <input type="radio" name="payment">
+                    Cash On Venue
+                </label>
+
+            </div>  -->
+
+                  
+
+                    <div class="terms">
+
+                        <label>
+                            <input type="checkbox" required>
+                            I agree to the Terms & Conditions and Privacy Policy.
+                        </label>
+
+                    </div>
+
+                   
+
+                    <button type="submit" class="register-btn">
+                        Register Now
+                    </button>
+
+                </form>
+
+            </div>
+
         </section>
 
 
 
 
-        <section class="events">
-            <h2>Featured Events</h2>
 
-            <div class="event-container">
+        <footer class="footer" id="contact">
 
-                <div class="event-card">
-                    <h3>Wedding Event</h3>
-                    <p>Luxury wedding planning services.</p>
-                    <button>Book Now</button>
+            <div class="footer-container">
+
+              
+                <div class="footer-card">
+
+                    <h2>
+                        <i class="fa-solid fa-crown"></i>
+                        RoyalEventCraft
+                    </h2>
+
+                    <p>
+                        RoyalEventCraft is a premium Event Management platform that
+                        simplifies planning, booking, and organizing unforgettable
+                        events including weddings, conferences, concerts, workshops,
+                        and corporate functions.
+                    </p>
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+
+                    </div>
+
                 </div>
 
-                <div class="event-card">
-                    <h3>Corporate Event</h3>
-                    <p>Professional business conferences.</p>
-                    <button>Book Now</button>
+              
+
+                <div class="footer-card">
+
+                    <h3>Contact Us</h3>
+
+                    <div class="contact">
+
+                        <p><i class="fa-solid fa-location-dot"></i> Indore, India</p>
+
+                        <p><i class="fa-solid fa-phone"></i> +91 1234567890</p>
+
+                        <p><i class="fa-solid fa-envelope"></i> royaleventcraft@gmail.com</p>
+
+                        <p><i class="fa-solid fa-clock"></i> Mon - Sat : 9:00 AM - 12:00 AM</p>
+
+                    </div>
+
                 </div>
 
-                <div class="event-card">
-                    <h3>Birthday Party</h3>
-                    <p>Memorable birthday celebrations.</p>
-                    <button>Book Now</button>
+              
+
+                <div class="footer-card">
+
+                    <h3>Newsletter</h3>
+
+                    <p>
+                        Subscribe to receive the latest event updates,
+                        offers and announcements.
+                    </p>
+
+                    <form class="newsletter">
+
+                        <input type="email" placeholder="Enter your email">
+
+                        <button type="submit">
+
+                            Subscribe
+
+                        </button>
+
+                    </form>
+
                 </div>
 
             </div>
-        </section>
-        <section class="events">
-            <h2>Featured Events</h2>
 
-            <div class="event-container">
+            <div class="footer-bottom">
 
-                <div class="event-card">
-                    <h3>Wedding Event</h3>
-                    <p>Luxury wedding planning services.</p>
-                    <button>Book Now</button>
-                </div>
+                <p>
 
-                <div class="event-card">
-                    <h3>Corporate Event</h3>
-                    <p>Professional business conferences.</p>
-                    <button>Book Now</button>
-                </div>
+                    © 2026 RoyalEventCraft. All Rights Reserved.
 
-                <div class="event-card">
-                    <h3>Birthday Party</h3>
-                    <p>Memorable birthday celebrations.</p>
-                    <button>Book Now</button>
-                </div>
+                </p>
+
+                <span>
+
+                    Crafted with ❤️ | Event Management System
+
+                </span>
 
             </div>
-        </section>
-        <section class="events">
-            <h2>Featured Events</h2>
 
-            <div class="event-container">
+        </footer>
 
-                <div class="event-card">
-                    <h3>Wedding Event</h3>
-                    <p>Luxury wedding planning services.</p>
-                    <button>Book Now</button>
-                </div>
 
-                <div class="event-card">
-                    <h3>Corporate Event</h3>
-                    <p>Professional business conferences.</p>
-                    <button>Book Now</button>
-                </div>
 
-                <div class="event-card">
-                    <h3>Birthday Party</h3>
-                    <p>Memorable birthday celebrations.</p>
-                    <button>Book Now</button>
-                </div>
 
-            </div>
-        </section>
     </div>
+    <script src="./script.js"></script>
 </body>
 
 </html>
