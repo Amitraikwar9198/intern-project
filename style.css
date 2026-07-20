@@ -47,7 +47,7 @@ header{
 }
 
 .navbar {
-    
+    position:fixed;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -250,7 +250,7 @@ header{
 .about-image img {
     border: 2px solid #D4AF37;
     width: 100%;
-    max-width: 400px;
+    max-width: 800px;
     height: auto;
     border-radius: 20px;
     transition: .5s;
@@ -927,7 +927,7 @@ header{
 }
 
 .service {
-    margin: 150px auto 10px auto;
+    margin: 200px auto 10px auto;
 
 }
 
