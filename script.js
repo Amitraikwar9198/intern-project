@@ -51,6 +51,23 @@ const handleNewsletterSubmit = (event) => {
     event.target.reset();
 };
 
+const handleHeroButtonClick = (event) => {
+    const buttonText = event.currentTarget.textContent.trim().toLowerCase();
+
+    if (buttonText.includes('book')) {
+        document.querySelector('.register-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const eventSelect = document.getElementById('eventSelect');
+        if (eventSelect) eventSelect.focus();
+        alert('Booking started! Please choose your event and complete the registration form.');
+        return;
+    }
+
+    if (buttonText.includes('explore')) {
+        document.querySelector('#events')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        alert('Explore events section opened. Browse the upcoming events below.');
+    }
+};
+
 const handleRegisterNowClick = (event) => {
     const card = event.currentTarget.closest('.event-card');
     if (!card) return;
@@ -97,12 +114,14 @@ const revealOnScroll = () => {
 const initPage = () => {
     const registrationForm = document.querySelector('.register-container form');
     const newsletterForm = document.querySelector('.newsletter');
+    const heroButtons = document.querySelectorAll('.hero-btns button');
     const eventButtons = document.querySelectorAll('.event-card button');
     const eventSelect = document.getElementById('eventSelect');
     const ticketCount = document.getElementById('ticketCount');
 
     if (registrationForm) registrationForm.addEventListener('submit', handleFormSubmit);
     if (newsletterForm) newsletterForm.addEventListener('submit', handleNewsletterSubmit);
+    if (heroButtons.length) heroButtons.forEach((button) => button.addEventListener('click', handleHeroButtonClick));
     if (eventButtons.length) eventButtons.forEach((button) => button.addEventListener('click', handleRegisterNowClick));
     if (eventSelect) eventSelect.addEventListener('change', updateBookingSummary);
     if (ticketCount) ticketCount.addEventListener('input', updateBookingSummary);
